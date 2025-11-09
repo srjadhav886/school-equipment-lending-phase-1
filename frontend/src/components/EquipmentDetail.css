@@ -1,0 +1,32 @@
+.equipment-detail-card {
+  background: white;
+  border-radius: 8px;
+  padding: 30px;
+  margin-top: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.equipment-header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.equipment-info {
+  margin: 30px 0;
+}
+
+.info-row {
+  display: flex;
+  margin-bottom: 15px;
+  gap: 20px;
+}
+
+.info-row strong {
+  min-width: 150px;
+}
+
+.info-row p {
+  margin: 0;
+}
